@@ -1,1 +1,1 @@
-Welcome to the HackerNews-Support wiki!
+Check out the app [Guide](https://github.com/devandsev/HackerNews-Support/wiki/Guide)
